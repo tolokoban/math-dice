@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "prompts": "^2.4.2"
+  },
+  "scripts": {
+    "play": "deno --allow-env --sloppy-imports play.ts",
+    "test": "deno --allow-env --sloppy-imports test.ts",
+    "format": "prettier -w ."
+  },
+  "devDependencies": {
+    "@types/prompts": "^2.4.9",
+    "prettier": "^3.6.2"
+  }
+}
